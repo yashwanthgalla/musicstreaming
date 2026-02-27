@@ -1,0 +1,218 @@
+[
+  {
+    "id": "a1",
+    "title": "Liked Songs",
+    "type": "user",
+    "cover": "https://images.unsplash.com/photo-1614680376593-902f74cf0d41?w=800&q=80",
+    "description": "Your favorite tracks",
+    "trackCount": 42,
+    "trackIds": []
+  },
+  {
+    "id": "a2",
+    "title": "Monday Motivation",
+    "type": "day",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&q=80",
+    "description": "Power through your Monday with energizing beats",
+    "trackCount": 45,
+    "trackIds": ["t1", "t5", "t10", "t15", "t20", "t25"]
+  },
+  {
+    "id": "a3",
+    "title": "Tuesday Vibes",
+    "type": "day",
+    "cover": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80",
+    "description": "Smooth sounds for a productive Tuesday",
+    "trackCount": 38,
+    "trackIds": ["t2", "t6", "t11", "t16", "t21", "t26"]
+  },
+  {
+    "id": "a4",
+    "title": "Wednesday Chill",
+    "type": "day",
+    "cover": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80",
+    "description": "Mid-week relaxation playlist",
+    "trackCount": 40,
+    "trackIds": ["t3", "t7", "t12", "t17", "t22", "t27"]
+  },
+  {
+    "id": "a5",
+    "title": "Thursday Throwback",
+    "type": "day",
+    "cover": "https://images.unsplash.com/photo-1506086679524-9b2f5a9f7f4f?w=800&q=80",
+    "description": "Classic hits to get you through Thursday",
+    "trackCount": 50,
+    "trackIds": ["t4", "t8", "t13", "t18", "t23", "t28"]
+  },
+  {
+    "id": "a6",
+    "title": "Friday Night",
+    "type": "day",
+    "cover": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800&q=80",
+    "description": "Weekend party starters",
+    "trackCount": 55,
+    "trackIds": ["t5", "t9", "t14", "t19", "t24", "t29"]
+  },
+  {
+    "id": "a7",
+    "title": "Saturday Energy",
+    "type": "day",
+    "cover": "https://images.unsplash.com/photo-1511379938547-c1f69b13d835?w=800&q=80",
+    "description": "High energy tracks for your weekend adventures",
+    "trackCount": 48,
+    "trackIds": ["t6", "t10", "t15", "t20", "t25", "t30"]
+  },
+  {
+    "id": "a8",
+    "title": "Sunday Reset",
+    "type": "day",
+    "cover": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80",
+    "description": "Peaceful vibes to recharge for the week ahead",
+    "trackCount": 35,
+    "trackIds": ["t7", "t11", "t16", "t21", "t26", "t31"]
+  },
+  {
+    "id": "a9",
+    "title": "Sunny Day",
+    "type": "weather",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&q=80",
+    "description": "Perfect soundtrack for a beautiful sunny day",
+    "trackCount": 42,
+    "trackIds": ["t2", "t12", "t22", "t32", "t42", "t52"]
+  },
+  {
+    "id": "a10",
+    "title": "Rainy Mood",
+    "type": "weather",
+    "cover": "https://images.unsplash.com/photo-1428908728789-d2de25dbd4e2?w=800&q=80",
+    "description": "Cozy tunes for a rainy day",
+    "trackCount": 38,
+    "trackIds": ["t3", "t13", "t23", "t33", "t43", "t53"]
+  },
+  {
+    "id": "a11",
+    "title": "Cloudy Contemplation",
+    "type": "weather",
+    "cover": "https://images.unsplash.com/photo-1501630834273-4b5604d2ee31?w=800&q=80",
+    "description": "Thoughtful melodies for overcast days",
+    "trackCount": 36,
+    "trackIds": ["t4", "t14", "t24", "t34", "t44", "t54"]
+  },
+  {
+    "id": "a12",
+    "title": "Snowy Serenity",
+    "type": "weather",
+    "cover": "https://images.unsplash.com/photo-1478827387698-1527781a4887?w=800&q=80",
+    "description": "Calm winter soundscapes",
+    "trackCount": 30,
+    "trackIds": ["t21", "t47", "t68", "t86", "t87", "t88"]
+  },
+  {
+    "id": "a13",
+    "title": "Happy & Uplifting",
+    "type": "mood",
+    "cover": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80",
+    "description": "Feel-good music to lift your spirits",
+    "trackCount": 50,
+    "trackIds": ["t1", "t11", "t17", "t23", "t35", "t46"]
+  },
+  {
+    "id": "a14",
+    "title": "Chill & Relax",
+    "type": "mood",
+    "cover": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80",
+    "description": "Unwind with these calming tracks",
+    "trackCount": 45,
+    "trackIds": ["t47", "t68", "t69", "t85", "t86", "t87"]
+  },
+  {
+    "id": "a15",
+    "title": "Focus Flow",
+    "type": "mood",
+    "cover": "https://images.unsplash.com/photo-1506086679524-9b2f5a9f7f4f?w=800&q=80",
+    "description": "Concentrate with instrumental beats",
+    "trackCount": 40,
+    "trackIds": ["t33", "t47", "t54", "t68", "t74", "t85"]
+  },
+  {
+    "id": "a16",
+    "title": "Energize & Move",
+    "type": "mood",
+    "cover": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800&q=80",
+    "description": "High-energy workout playlist",
+    "trackCount": 48,
+    "trackIds": ["t25", "t37", "t41", "t44", "t58", "t62"]
+  },
+  {
+    "id": "a17",
+    "title": "Melancholy Moments",
+    "type": "mood",
+    "cover": "https://images.unsplash.com/photo-1511379938547-c1f69b13d835?w=800&q=80",
+    "description": "For when you're in your feelings",
+    "trackCount": 35,
+    "trackIds": ["t39", "t50", "t51", "t72", "t73", "t87"]
+  },
+  {
+    "id": "a18",
+    "title": "Party Anthems",
+    "type": "mood",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&q=80",
+    "description": "Turn up the volume!",
+    "trackCount": 52,
+    "trackIds": ["t5", "t25", "t37", "t43", "t46", "t62"]
+  },
+  {
+    "id": "a19",
+    "title": "Road Trip",
+    "type": "user",
+    "cover": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80",
+    "description": "Your personal driving playlist",
+    "trackCount": 44,
+    "trackIds": ["t10", "t20", "t30", "t40", "t42", "t55"]
+  },
+  {
+    "id": "a20",
+    "title": "Morning Coffee",
+    "type": "user",
+    "cover": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80",
+    "description": "Start your day right",
+    "trackCount": 28,
+    "trackIds": ["t1", "t11", "t27", "t54", "t68", "t86"]
+  },
+  {
+    "id": "a21",
+    "title": "Late Night Lounge",
+    "type": "user",
+    "cover": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
+    "description": "Smooth vibes after dark",
+    "trackCount": 33,
+    "trackIds": ["t38", "t50", "t51", "t65", "t72", "t87"]
+  },
+  {
+    "id": "a22",
+    "title": "Gym Beast Mode",
+    "type": "user",
+    "cover": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80",
+    "description": "Push harder with these tracks",
+    "trackCount": 40,
+    "trackIds": ["t25", "t37", "t41", "t44", "t58", "t80"]
+  },
+  {
+    "id": "a23",
+    "title": "Study Session",
+    "type": "user",
+    "cover": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80",
+    "description": "Boost productivity with lo-fi beats",
+    "trackCount": 36,
+    "trackIds": ["t47", "t68", "t69", "t74", "t85", "t86"]
+  },
+  {
+    "id": "a24",
+    "title": "Summer Nights",
+    "type": "mood",
+    "cover": "https://images.unsplash.com/photo-1502472584811-0a2f2feb8968?w=800&q=80",
+    "description": "Warm evenings and good vibes",
+    "trackCount": 42,
+    "trackIds": ["t6", "t15", "t26", "t45", "t52", "t71"]
+  }
+]
